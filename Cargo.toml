@@ -1,0 +1,14 @@
+[package]
+name = "requests-guru"
+version = "0.1.0"
+edition = "2024"
+description = "Python requests-style HTTP client for Rust - session with persistent cookies, params/form/json bodies, Basic auth, redirects with history (301/302/303 to GET, 307/308 keep method), raise_for_status, Response.json()/text()/content and a zero-dependency HTTP/1.1 transport"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/requests-guru"
+homepage = "https://github.com/StarcevAlexander/requests-guru"
+readme = "README.md"
+keywords = ["requests", "http", "client", "session", "cookies"]
+categories = ["web-programming::http-client"]
+
+[dependencies]
+serde_json = "1"
